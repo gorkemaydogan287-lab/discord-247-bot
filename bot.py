@@ -5,7 +5,7 @@ TOKEN = os.getenv("BOT_TOKEN")
 if not TOKEN:
     raise RuntimeError("BOT_TOKEN bulunamadı!")
 
-CHANNEL_ID = 1583536156153225417
+CHANNEL_ID = 1504912542965698580
 
 class MyBot(discord.Client):
     async def on_ready(self):
