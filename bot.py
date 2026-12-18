@@ -2,8 +2,9 @@
 import os
 import discord
 
-TOKEN = os.environ["BOT_TOKEN"]
-CHANNEL_ID = 1504912542965698580
+TOKEN = os.getenv("BOT_TOKEN")
+if not TOKEN:
+    raise RuntimeError("BOT_TOKEN Railway ortamına aktarılmamış.")CHANNEL_ID = 1504912542965698580
 
 class MyBot(discord.Client):
     async def on_ready(self):
